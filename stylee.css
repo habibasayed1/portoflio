@@ -1,0 +1,23 @@
+ .contact-card {
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 30px;
+      background: #ffffff;
+      transition: transform 0.2s ease-in-out;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+    .icon {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #0d6efd;
+    }
+    .contact{
+          text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color:#5c4309;
+    text-shadow: 2px 2px 8px rgba(196, 182, 27, 0.4);
+    }

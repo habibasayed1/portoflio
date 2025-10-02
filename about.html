@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+ <link rel="stylesheet" href="stylea.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+  
+<!-- Navbar -->
+<nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="./image/97dd54b6-2d03-4478-91af-29b24fda9743.png" 
+           alt="Envision Design Logo" height="50px" width="150px">
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible Menu -->
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact us</a>
+        </li>
+
+        <!-- Dropdown inside collapse -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+             
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="index.html">Home</a></li>
+            <li><a class="dropdown-item" href="about.html">About us</a></li>
+            <li><a class="dropdown-item" href="contact.html">Contact us</a></li>
+            <li><hr class="dropdown-divider"></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--cursoll-->
+
+<div class="container marketing"style="margin-top: 150px;">
+<div id="myCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./image/lay.jpg" class="d-block w-100" alt="Interior Design 1" height="600">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Elegance in Every Detail</h5>
+        <p>We craft interiors that inspire and endure.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./image/ba.jpg" class="d-block w-100" alt="Interior Design 2" height="600">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Modern Living Spaces</h5>
+        <p>Where creativity meets functionality.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./image/c5c3bcfd.jpg" class="d-block w-100" alt="Interior Design 3" height="600">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Luxury Redefined</h5>
+        <p>Timeless interiors with a modern touch.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+  <div class="row">
+    <div class="col-lg-4">
+      
+      <h2 class="fw-normal">Creative Designs</h2>
+      <p>We craft modern, elegant, and functional spaces tailored to your needs.</p>
+      
+    </div>
+
+    <div class="col-lg-4">
+      
+      <h2 class="fw-normal">Expert Team</h2>
+      <p>Our passionate designers bring innovation and precision to every project.</p>
+      
+    </div>
+
+    <div class="col-lg-4">
+       <h2 class="fw-normal">Trusted Service</h2>
+      <p>From start to finish, we ensure quality and a seamless design experience.</p>
+
+    </div>
+  </div>
+
+</div>
+
+    <!-- Album Section -->
+ 
+ 
+
+
+<div class="container mt-5">
+  <h1 class="carousel-title text-center fw-bold mb-4" style="text-shadow: 2px 2px 8px rgba(171, 116, 44, 0.6); color:#3e301c;">
+    Our Designs
+  </h1>
+
+  <div id="carouselGallery" class="carousel slide mb-6" data-bs-ride="carousel">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselGallery" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselGallery" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carouselGallery" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./image/WhatsApp Image 2025-10-01 at 12.15.32 PM.jpeg" class="d-block w-100" alt="Bedroom Design" style="height:500px; object-fit:cover;">
+        <div class="carousel-caption text-start">
+          <h1>Modern Bedroom</h1>
+          <p class="opacity-75">Elegant bedroom design with cozy atmosphere.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="./image/WhatsApp Image 2025-10-01 at 12.15.32 PM (1).jpeg" class="d-block w-100" alt="Living Room Design" style="height:500px; object-fit:cover;">
+        <div class="carousel-caption">
+          <h1>Luxury Bedroom</h1>
+          <p>Spacious and stylish bedroom for modern lifestyle.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="./image/WhatsApp Image 2025-10-01 at 12.15.32 PM (2).jpeg" class="d-block w-100" alt="Kitchen Design" style="height:500px; object-fit:cover;">
+        <div class="carousel-caption text-end">
+          <h1>Contemporary curtains</h1>
+          <p>Functional and beautiful curtain ideas.</p>
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselGallery" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselGallery" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+
+<div class="container marketing" style="margin-top:150px;">
+
+  <!-- Featurette: Home Design Advice -->
+  <div class="row featurette align-items-center">
+    <!-- Image -->
+    <div class="col-md-5">
+      <img src="./image/env.jpg" 
+           class="img-fluid rounded shadow" 
+           alt="Home Design Advice" 
+           style="max-height:500px; object-fit:cover; width:800px ;">
+    </div>
+
+    <!-- Text -->
+    <div class="col-md-7 d-flex flex-column justify-content-center text-align-center">
+      <h2 class="featurette-heading fw-bold lh-1 text-center">
+        Choosing the Right Colors
+      </h2>
+      <p class="lead text-center">
+        When designing your home, start with soft neutral shades as a base, then add accent colors that reflect your personality and create balance. 
+        Always consider lighting and furniture harmony when selecting tones.  
+        At <strong>Envision</strong>, we bring your ideas to life by guiding you in choosing the perfect colors and designs that match your style and create a space you’ll love.
+      </p>
+    </div>
+  </div>
+
+  <hr class="featurette-divider">
+</div>
+
+
+<div class="album py-5 bg-body-tertiary">
+  <div class="container">
+    <h2 class="dinning text-center mb-5 fw-bold">Modern Dining Rooms</h2>
+    <div class="row justify-content-center">
+      
+      <!-- First Card -->
+      <div class="col-md-5">
+        <div class="card shadow-sm text-center">
+          <img src="./image/d1.jpg" class="cardd-img-top" alt="Dining Room 1">
+          <div class="card-body">
+            <p class="card-text">
+              A modern dining room design with clean lines and a cozy atmosphere, perfect for family gatherings.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Card -->
+      <div class="col-md-5">
+        <div class="card shadow-sm text-center">
+          <img src="./image/d2.jpeg" class="cardd-img-top" alt="Dining Room 2">
+          <div class="card-body">
+            <p class="card-text">
+              Elegant dining room with a contemporary touch, combining style and comfort for any occasion.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="album py-5 bg-body-tertiary">
+  <div class="container">
+    <h2 class=" bed text-center mb-5 fw-bold">Bedrooms</h2>
+    <div class="row">
+
+      <!-- 1. Modern Bed -->
+      <div class="col-md-6 mb-4">
+        <div class="card shadow-sm text-center">
+          <img src="./image/bed.jfif" class="card-img-top img-fluid" alt="Modern Bed" style="object-fit:contain; height: auto;">
+          <div class="card-body">
+            <p class="card-text">
+              A stylish modern bed design that blends comfort with a sleek, minimalist look.
+            </p>
+          </div>
+        </div>
+      </div>
+
+ <!-- 2. Modern TV Style -->
+      <div class="col-md-6 mb-4">
+        <div class="card shadow-sm text-center">
+          <img src="./image/tv unit.jfif" class="card-img-top img-fluid" alt="Modern TV Style" style="object-fit:contain; height: auto;">
+          <div class="card-body">
+            <p class="card-text">
+              A modern TV wall design with clean lines, ideal for enhancing your bedroom’s aesthetic.
+            </p>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- 3. Modern Dressing -->
+      <div class="col-md-6 mb-4">
+        <div class="card shadow-sm text-center">
+          <img src="./image/dressing1.jfif" class="card-img-top img-fluid" alt="Modern Dressing" style="object-fit:contain; height: auto;">
+          <div class="card-body">
+            <p class="card-text">
+              A modern dressing unit offering functionality with elegant storage solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Modern Dressing -->
+      <div class="col-md-6 mb-4">
+        <div class="card shadow-sm text-center">
+          <img src="./image/dressing2.jfif" class="card-img-top img-fluid" alt="Modern Dressing 2" style="object-fit:contain; height: auto;">
+          <div class="card-body">
+            <p class="card-text">
+              Contemporary dressing design combining style, practicality, and organization.
+            </p>
+          </div>
+        </div>
+      </div>
+
+     
+
+    </div>
+  </div>
+</div>
+
+    
+<div class="album py-5 bg-body-tertiary">
+  <div class="container">
+    <h2 class="dinning text-center mb-5 fw-bold">Bathroom</h2>
+    <div class="row justify-content-center">
+      
+      <!-- First Card -->
+      <div class="col-md-5">
+        <div class="card shadow-sm text-center">
+          <img src="./image/bath1.jfif" class="cardd-img-top" alt="Dining Room 1">
+          <div class="card-body">
+            <p class="card-text">
+             A sleek modern bathroom design featuring elegant fixtures and a relaxing atmosphere, blending style with functionality.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Card -->
+      <div class="col-md-5">
+        <div class="card shadow-sm text-center">
+          <img src="./image/bath2.jfif" class="cardd-img-top" alt="Dining Room 2">
+          <div class="card-body">
+            <p class="card-text">
+             Contemporary bathroom with clean lines and smart storage solutions, creating a fresh and calming space.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <footer class="py-4 my-4 border-top">
+    <ul class="nav justify-content-center mb-3">
+      <li class="nav-item"><a href="index.html" class="nav-link px-3 text-dark fw-bold">Home</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link px-3 text-dark">About us </a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link px-3 text-dark">ContactUs</a></li>
+    
+    </ul>
+    <p class="text-center text-muted">© 2025 Envision Design. All rights reserved.</p>
+  </footer>
+</div>
+
+</body>
+</html>

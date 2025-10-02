@@ -1,0 +1,98 @@
+
+.navbar-brand img {
+  height: 70px;
+  width: auto;  
+}
+  .card-img-top {
+    height: 250px; 
+    object-fit: cover; 
+  }
+
+   .carousel-title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #222;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+   }
+
+
+ /* Gallery Carousel */
+
+#carouselGallery .carousel-item img {
+    height: 250px;       
+    object-fit: cover;   
+
+}
+
+.carousel-title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #5c4309;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+ .featurette-heading{
+
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color:#5c4309;
+    text-shadow: 2px 2px 8px rgba(196, 182, 27, 0.4);
+}
+.lead{
+text-align: center;
+justify-content: center;
+align-items:center;
+font-size: 1.4rem;
+color: #322f2f;
+}
+.dinning{
+   text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color:#5c4309;
+    text-shadow: 2px 2px 8px rgba(196, 182, 27, 0.4);
+}
+
+.cardd-img-top {
+  height: 300px;
+  width: 100%;
+  object-fit: cover; 
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 8px;
+}
+
+.cardd-img-top:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+
+
+ .card-img-top {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 8px;
+  }
+
+  .card-img-top:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+  }
+.bed{
+ text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color:#5c4309;
+    text-shadow: 2px 2px 8px rgba(196, 182, 27, 0.4);
+
+}
+
